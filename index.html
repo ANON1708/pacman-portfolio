@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pacman Portfolio — Ira Badyal</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="title">Hello World</h1>
+
+    <div class="info-bar">
+      <div class="score-box">
+        SCORE: <span id="score">0</span>
+      </div>
+
+      <div class="controls-box">
+        ARROW KEYS / WASD
+      </div>
+    </div>
+  </header>
+
+  <!-- Game Frame -->
+  <main class="game-wrapper">
+
+    <div class="game-frame">
+
+      <!-- Grid board -->
+      <div id="game-board"></div>
+
+      <!-- Pacman -->
+      <div id="pacman"></div>
+
+    </div>
+
+  </main>
+
+  <!-- Toast notification -->
+  <div id="toast"></div>
+
+  <!-- Win Overlay -->
+  <div id="win-overlay" class="hidden">
+    <div class="win-content">
+      <h2>GAME COMPLETE</h2>
+      <p>Final Score: 900</p>
+      <button id="restart-btn">Play Again</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="scripts/tiles.js"></script>
+  <script src="scripts/game.js"></script>
+
+</body>
+</html>
